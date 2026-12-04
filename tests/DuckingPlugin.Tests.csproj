@@ -24,7 +24,7 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.7.0" />
     <PackageReference Include="xunit.v3" Version="3.2.2" />
-    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="4.0.0" />
     <!-- FluentAssertions pinned to 7.x — 8.x changed its license to a paid
          model for commercial use. -->
     <PackageReference Include="FluentAssertions" Version="7.2.2" />
